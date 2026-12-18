@@ -17,7 +17,7 @@ GitHub: [@JashDolar09](https://github.com/JashDolar09)
 
 A walkthrough video covering the 11-table Star Schema data model, Power Query transformations, DAX calculations, interactive slicers, and 5-page report navigation will be added below.
 
-- **Video Walkthrough:** *Add Google Drive / YouTube walkthrough link here*
+- **Video Walkthrough:** *https://drive.google.com/file/d/1CeRJ-bBF16mnOqKWq63IhVXTexqlOgFL/view?usp=sharing*
 
 ---
 
